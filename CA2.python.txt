@@ -1,0 +1,13 @@
+import random
+import time
+max = int(input("Enter Maximum Temperature in Celcius: "))
+min = int(input("Enter Minimum Temoerature in Celcius: "))
+timet = int(input("Enter run time: "))
+
+mean = 0
+for i in range(timet//2):
+  a = random.randint(min,max);
+  print("READING",i,":The temperature is:",float(a),"C")
+  mean = mean+a
+  time.sleep(2)
+  print("Experimental value obtained:",mean/5,"C");
